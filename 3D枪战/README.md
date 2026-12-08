@@ -1,4 +1,4 @@
-# 铁壁行动 · Operation Ironhold
+# 3D枪战
 
 一款基于 three.js 的第一人称 3D 射击游戏。前端采用**单文件分发**：`game.js`、`gun-skins.js`、`three.min.js` 全部内联进 `index.html`，部署时只需一个 HTML 文件；后端是 Node.js 房间制 WebSocket 服务，提供多人同步、账号、好友私聊、皮肤与排行榜等功能。
 
@@ -79,7 +79,6 @@ data/modes.json       模式与房间管控
 | 用途 | 默认值 |
 | --- | --- |
 | 后台入口密码 | `DEMO_ADMIN` |
-| 开发者面板密码 | `DEMO_DEV` |
 | 人物皮肤默认解锁密码 | `demo666` |
 | 老牛皮肤解锁密码 | `demo888` |
 
