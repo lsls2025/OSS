@@ -1,0 +1,1415 @@
+{
+ "v": 3,
+ "users": {
+  "seat:57": {
+   "seat": 57,
+   "name": "林帅",
+   "salt": "",
+   "hash": "",
+   "created": 1795427103362,
+   "lastLogin": 1796713453480,
+   "banned": false,
+   "set": {
+    "v": 1,
+    "q": 0,
+    "laser": 1,
+    "tip": 1,
+    "keys": {
+     "sprint": "KeyW",
+     "crouchHold": "ShiftLeft"
+    },
+    "layout": {
+     "v": 2,
+     "d": {
+      "mapWrap": {
+       "dx": 0,
+       "dy": 0,
+       "s": 1
+      },
+      "stickBase": {
+       "dx": -23.62500762939453,
+       "dy": -3.0833587646484375,
+       "s": 1
+      },
+      "vitals": {
+       "dx": 0,
+       "dy": 0,
+       "s": 1
+      },
+      "netstat": {
+       "dx": 0,
+       "dy": 0,
+       "s": 1,
+       "hidden": true
+      },
+      "slots": {
+       "dx": 0,
+       "dy": 0,
+       "s": 1
+      },
+      "ammo": {
+       "dx": 0,
+       "dy": 0,
+       "s": 1
+      },
+      "trainBox": {
+       "dx": 24.273757934570312,
+       "dy": -83.16047668457031,
+       "s": 1
+      },
+      "btnGfx": {
+       "dx": -52.57518005371094,
+       "dy": -4.541664123535156,
+       "s": 0.893
+      },
+      "btnCrouch": {
+       "dx": 12.20831298828125,
+       "dy": -17.708335876464844,
+       "s": 0.893
+      },
+      "btnReload": {
+       "dx": -138.29168701171875,
+       "dy": -108.75000953674316,
+       "s": 0.636
+      },
+      "btnAds": {
+       "dx": -10.625,
+       "dy": -70.04166412353516,
+       "s": 1
+      },
+      "btnFire": {
+       "dx": -85.328857421875,
+       "dy": -69.962890625,
+       "s": 0.797
+      },
+      "btnJump": {
+       "dx": 76.1744384765625,
+       "dy": 134.69530487060547,
+       "s": 1.572
+      },
+      "btnPickup": {
+       "dx": 356.8190460205078,
+       "dy": -106.49999618530273,
+       "s": 0.636
+      },
+      "btnLeanL": {
+       "dx": -1.0416717529296875,
+       "dy": 24,
+       "s": 1.12
+      },
+      "btnLeanR": {
+       "dx": 21.672515869140625,
+       "dy": 24.974937438964844,
+       "s": 1.12
+      },
+      "btnView": {
+       "dx": -55.333351135253906,
+       "dy": -4.916664123535156,
+       "s": 0.893
+      },
+      "btnCtrl": {
+       "dx": -55.416656494140625,
+       "dy": -4.716472625732422,
+       "s": 0.893
+      },
+      "btnTrain": {
+       "dx": -49.999969482421875,
+       "dy": -4.976890563964844,
+       "s": 0.893
+      },
+      "btnProne": {
+       "dx": 13.08331298828125,
+       "dy": -17.5,
+       "s": 0.893
+      },
+      "btnSprint": {
+       "dx": -570.7083053588867,
+       "dy": -247.95834732055664,
+       "s": 1
+      }
+     },
+     "t": {
+      "netstat": {
+       "dx": -8.625,
+       "dy": -72.66666412353516,
+       "s": 1,
+       "hidden": true
+      },
+      "stickBase": {
+       "dx": -14.458335876464844,
+       "dy": 19.541671752929688,
+       "s": 1
+      },
+      "btnPickup": {
+       "dx": 417.3333282470703,
+       "dy": -111,
+       "s": 0.636
+      },
+      "ammo": {
+       "dx": 7.1666259765625,
+       "dy": -44.91667175292969,
+       "s": 0.797
+      },
+      "btnLeanL": {
+       "dx": -2.7083282470703125,
+       "dy": 29.25,
+       "s": 1
+      },
+      "btnLeanR": {
+       "dx": 6.9583282470703125,
+       "dy": 30.125,
+       "s": 1
+      },
+      "top": {
+       "dx": 3.25,
+       "dy": -4.791662216186523,
+       "s": 0.636
+      },
+      "btnDrop": {
+       "dx": 0,
+       "dy": 0,
+       "s": 1
+      }
+     }
+    },
+    "sens": 3,
+    "decal": {
+     "v": 128,
+     "c": 0
+    },
+    "skin": "zero",
+    "gskins": {
+     "rifle": "gold",
+     "ak47": "gold",
+     "shotgun": "puregold",
+     "spas12": "puregold",
+     "pistol": "gold",
+     "sniper": "gold",
+     "grenade": "gold",
+     "flash": "default",
+     "smoke": "default",
+     "molotov": "default"
+    },
+    "lobbyGun": {
+     "on": 1,
+     "w": 0,
+     "wid": "ak47"
+    },
+    "menuChar": 0
+   },
+   "unlocked": [
+    "default"
+   ],
+   "gunskins": [],
+   "setAt": 1796645452748
+  },
+  "seat:06": {
+   "seat": 6,
+   "name": "陈志康",
+   "salt": "",
+   "hash": "",
+   "created": 1795435910981,
+   "lastLogin": 1796444050926,
+   "banned": false,
+   "set": {
+    "v": 1,
+    "q": 0,
+    "laser": 1,
+    "tip": 1,
+    "keys": {},
+    "layout": {
+     "v": 2,
+     "d": {},
+     "t": {}
+    },
+    "sens": 7.2,
+    "decal": {
+     "v": 128,
+     "c": 0
+    },
+    "skin": "default",
+    "gskins": {
+     "rifle": "photo",
+     "ak47": "default",
+     "shotgun": "default",
+     "spas12": "default",
+     "pistol": "default",
+     "sniper": "purple",
+     "grenade": "default",
+     "flash": "default",
+     "smoke": "default",
+     "molotov": "default"
+    },
+    "lobbyGun": {
+     "on": 0,
+     "w": 0,
+     "wid": ""
+    },
+    "menuChar": 0
+   },
+   "unlocked": [
+    "default",
+    "niulai",
+    "zero"
+   ],
+   "gunskins": [],
+   "setAt": 1796113840047
+  },
+  "seat:11": {
+   "seat": 11,
+   "name": "杨灵明",
+   "salt": "",
+   "hash": "",
+   "created": 1795498530730,
+   "lastLogin": 1796111386515,
+   "banned": false,
+   "set": {
+    "v": 1,
+    "q": 0,
+    "laser": 0,
+    "tip": 1,
+    "keys": {},
+    "layout": {
+     "v": 2,
+     "d": {},
+     "t": {
+      "btnDrop": {
+       "dx": 161.78340911865234,
+       "dy": 54.99916076660156,
+       "s": 1
+      },
+      "btnPickup": {
+       "dx": 99.77516174316406,
+       "dy": -38.49873352050781,
+       "s": 1
+      },
+      "btnFire": {
+       "dx": -130.98040771484375,
+       "dy": -90.13107299804688,
+       "s": 1.404
+      },
+      "btnCrouch": {
+       "dx": 165.06414794921875,
+       "dy": 110.48965454101562,
+       "s": 1.572
+      },
+      "btnJump": {
+       "dx": 4.4158935546875,
+       "dy": -123.14627456665039,
+       "s": 1.572
+      },
+      "btnAds": {
+       "dx": 79.480224609375,
+       "dy": -87.05386352539062,
+       "s": 1.572
+      },
+      "btnReload": {
+       "dx": -201.1610107421875,
+       "dy": -147.69139862060547,
+       "s": 1.404
+      },
+      "btnProne": {
+       "dx": 70.6419677734375,
+       "dy": 117.46218872070312,
+       "s": 1.572
+      },
+      "vitals": {
+       "dx": 21.11111068725586,
+       "dy": -183.11111450195312,
+       "s": 1
+      },
+      "carHud": {
+       "dx": 668.9106140136719,
+       "dy": -339.9999885559082,
+       "s": 1
+      },
+      "slots": {
+       "dx": -477.8693542480469,
+       "dy": -105.37936401367188,
+       "s": 1
+      },
+      "btnLeanL": {
+       "dx": -39.44445037841797,
+       "dy": 3.888916015625,
+       "s": 1.12
+      },
+      "btnLeanR": {
+       "dx": -18.666671752929688,
+       "dy": 2.666656494140625,
+       "s": 1.12
+      },
+      "stickBase": {
+       "dx": 33.77777862548828,
+       "dy": 12,
+       "s": 1
+      },
+      "ammo": {
+       "dx": -3.5555419921875,
+       "dy": -26.222225189208984,
+       "s": 1
+      }
+     }
+    },
+    "sens": 4,
+    "decal": {
+     "v": 128,
+     "c": 0
+    },
+    "skin": "default",
+    "gskins": {
+     "rifle": "photo",
+     "ak47": "default",
+     "shotgun": "diamond",
+     "spas12": "default",
+     "pistol": "diamond",
+     "sniper": "purple",
+     "grenade": "black",
+     "flash": "default",
+     "smoke": "default",
+     "molotov": "default"
+    },
+    "lobbyGun": {
+     "on": 1,
+     "w": 0,
+     "wid": "ak47"
+    },
+    "menuChar": 0
+   },
+   "unlocked": [
+    "default",
+    "niulai"
+   ],
+   "gunskins": [],
+   "setAt": 1796112045854
+  },
+  "seat:13": {
+   "seat": 13,
+   "name": "赵子硕",
+   "salt": "",
+   "hash": "",
+   "created": 1795498568200,
+   "lastLogin": 1796453846364,
+   "banned": false,
+   "set": {
+    "v": 1,
+    "q": 0,
+    "laser": 0,
+    "tip": 1,
+    "keys": {},
+    "layout": {
+     "v": 2,
+     "d": {
+      "mapWrap": {
+       "dx": -3,
+       "dy": 42,
+       "s": 1
+      },
+      "ammo": {
+       "dx": 14,
+       "dy": 10,
+       "s": 1
+      }
+     },
+     "t": {
+      "btnDrop": {
+       "dx": -104.0403823852539,
+       "dy": 29.541671752929688,
+       "s": 1
+      },
+      "btnPickup": {
+       "dx": -121.44882202148438,
+       "dy": -114.35810852050781,
+       "s": 1
+      },
+      "btnFire": {
+       "dx": -145.20263671875,
+       "dy": -108.35330200195312,
+       "s": 1.404
+      },
+      "btnCrouch": {
+       "dx": 145.50860595703125,
+       "dy": 95.822998046875,
+       "s": 1.572
+      },
+      "btnJump": {
+       "dx": 59.75311279296875,
+       "dy": -37.273441314697266,
+       "s": 1.572
+      },
+      "btnAds": {
+       "dx": -9.3421630859375,
+       "dy": -173.68926239013672,
+       "s": 1.572
+      },
+      "btnReload": {
+       "dx": -201.1610107421875,
+       "dy": -147.69139862060547,
+       "s": 1.404
+      },
+      "btnProne": {
+       "dx": 56.41973876953125,
+       "dy": 107.68441772460938,
+       "s": 1.572
+      },
+      "vitals": {
+       "dx": 370.68792724609375,
+       "dy": -384.4974136352539,
+       "s": 1
+      },
+      "carHud": {
+       "dx": 670.7000885009766,
+       "dy": -370.60804557800293,
+       "s": 1
+      },
+      "slots": {
+       "dx": -466.7521667480469,
+       "dy": -107.52084350585938,
+       "s": 1
+      },
+      "btnLeanL": {
+       "dx": -4.494804382324219,
+       "dy": -120.58073425292969,
+       "s": 1.404
+      },
+      "btnLeanR": {
+       "dx": 52.09245300292969,
+       "dy": -123.93968200683594,
+       "s": 1.404
+      },
+      "stickBase": {
+       "dx": 65.13846206665039,
+       "dy": -15.265167236328125,
+       "s": 1.12
+      },
+      "ammo": {
+       "dx": -837.8936157226562,
+       "dy": 10.542964935302734,
+       "s": 1
+      }
+     }
+    },
+    "sens": 5,
+    "decal": {
+     "v": 128,
+     "c": 0
+    },
+    "skin": "track",
+    "gskins": {
+     "rifle": "carbine",
+     "ak47": "default",
+     "shotgun": "default",
+     "spas12": "default",
+     "pistol": "default",
+     "sniper": "default",
+     "grenade": "black",
+     "flash": "default",
+     "smoke": "default",
+     "molotov": "default"
+    },
+    "lobbyGun": {
+     "on": 1,
+     "w": 0,
+     "wid": "ak47"
+    },
+    "menuChar": 0
+   },
+   "unlocked": [
+    "default",
+    "zero",
+    "niulai"
+   ],
+   "gunskins": [],
+   "setAt": 1796454382813
+  },
+  "seat:01": {
+   "seat": 1,
+   "name": "陈佳欣",
+   "salt": "",
+   "hash": "",
+   "created": 1795694931909,
+   "lastLogin": 1795695081713,
+   "banned": false,
+   "set": null,
+   "unlocked": [
+    "default"
+   ],
+   "gunskins": []
+  },
+  "seat:29": {
+   "seat": 29,
+   "name": "李佳豪",
+   "salt": "",
+   "hash": "",
+   "created": 1795844350523,
+   "lastLogin": 1796305775237,
+   "banned": false,
+   "set": {
+    "v": 1,
+    "q": 2,
+    "laser": 1,
+    "tip": 1,
+    "keys": {},
+    "layout": {
+     "v": 2,
+     "d": {},
+     "t": {
+      "btnJump": {
+       "dx": 86.03778076171875,
+       "dy": 60.98114013671875,
+       "s": 1
+      },
+      "btnReload": {
+       "dx": 3.01885986328125,
+       "dy": -10.867935180664062,
+       "s": 1
+      },
+      "btnAds": {
+       "dx": -2.41510009765625,
+       "dy": 85.27316284179688,
+       "s": 1
+      },
+      "btnCrouch": {
+       "dx": 109.88671875,
+       "dy": 79.39622497558594,
+       "s": 1
+      },
+      "btnProne": {
+       "dx": 112.0001220703125,
+       "dy": -56.15093994140625,
+       "s": 1
+      },
+      "slots": {
+       "dx": -144.3018798828125,
+       "dy": -317.5849075317383,
+       "s": 1
+      },
+      "btnPickup": {
+       "dx": 530.7170715332031,
+       "dy": 188.07546997070312,
+       "s": 1
+      },
+      "btnDrop": {
+       "dx": -182.03773498535156,
+       "dy": 21.73584747314453,
+       "s": 1
+      },
+      "stickBase": {
+       "dx": -17.207542419433594,
+       "dy": -12.8363037109375,
+       "s": 1
+      },
+      "vitals": {
+       "dx": 4.226417541503906,
+       "dy": -7.5471649169921875,
+       "s": 1
+      }
+     }
+    },
+    "sens": 3,
+    "decal": {
+     "v": 128,
+     "c": 0
+    },
+    "skin": "default",
+    "gskins": {
+     "rifle": "carbine",
+     "ak47": "diamond",
+     "shotgun": "gold",
+     "spas12": "default",
+     "pistol": "diamond",
+     "sniper": "black",
+     "grenade": "black",
+     "flash": "default",
+     "smoke": "default",
+     "molotov": "default"
+    },
+    "lobbyGun": {
+     "on": 1,
+     "w": 3,
+     "wid": "sniper"
+    },
+    "menuChar": 0
+   },
+   "unlocked": [
+    "default"
+   ],
+   "gunskins": [],
+   "setAt": 1796305859048
+  },
+  "seat:56": {
+   "seat": 56,
+   "name": "王鑫烁",
+   "salt": "",
+   "hash": "",
+   "created": 1795846070605,
+   "lastLogin": 1796598106488,
+   "banned": false,
+   "set": {
+    "v": 1,
+    "q": 2,
+    "laser": 1,
+    "tip": 1,
+    "keys": {},
+    "layout": {
+     "v": 2,
+     "d": {},
+     "t": {
+      "btnJump": {
+       "dx": -1,
+       "dy": 64,
+       "s": 1
+      },
+      "btnAds": {
+       "dx": -866,
+       "dy": -299,
+       "s": 1
+      },
+      "btnCrouch": {
+       "dx": -17,
+       "dy": 148,
+       "s": 1
+      },
+      "btnProne": {
+       "dx": 72,
+       "dy": 92,
+       "s": 1
+      }
+     }
+    },
+    "sens": 3,
+    "decal": {
+     "v": 128,
+     "c": 0
+    },
+    "skin": "newchar",
+    "gskins": {
+     "rifle": "photo",
+     "ak47": "default",
+     "shotgun": "diamond",
+     "spas12": "default",
+     "pistol": "default",
+     "sniper": "purple",
+     "grenade": "default",
+     "flash": "default",
+     "smoke": "default",
+     "molotov": "default"
+    },
+    "lobbyGun": {
+     "on": 1,
+     "w": 0,
+     "wid": ""
+    },
+    "menuChar": 0
+   },
+   "unlocked": [
+    "default"
+   ],
+   "gunskins": [],
+   "setAt": 1796545922360
+  },
+  "seat:18": {
+   "seat": 18,
+   "name": "王俊哲",
+   "salt": "",
+   "hash": "",
+   "created": 1795850545189,
+   "lastLogin": 1796213594039,
+   "banned": false,
+   "set": {
+    "v": 1,
+    "q": 0,
+    "laser": 1,
+    "tip": 1,
+    "keys": {},
+    "layout": {
+     "v": 2,
+     "d": {
+      "carHud": {
+       "dx": -4,
+       "dy": 7,
+       "s": 1
+      },
+      "slots": {
+       "dx": -96,
+       "dy": 120,
+       "s": 1
+      }
+     },
+     "t": {}
+    },
+    "sens": 3,
+    "decal": {
+     "v": 128,
+     "c": 0
+    },
+    "skin": "track",
+    "gskins": {
+     "rifle": "carbine",
+     "ak47": "flame",
+     "shotgun": "default",
+     "spas12": "default",
+     "pistol": "default",
+     "sniper": "default",
+     "grenade": "default",
+     "flash": "default",
+     "smoke": "default",
+     "molotov": "default"
+    },
+    "lobbyGun": {
+     "on": 0,
+     "w": 0,
+     "wid": ""
+    },
+    "menuChar": 0
+   },
+   "unlocked": [
+    "default"
+   ],
+   "gunskins": [],
+   "setAt": 1796112418429
+  },
+  "seat:49": {
+   "seat": 49,
+   "name": "林家豪",
+   "salt": "",
+   "hash": "",
+   "created": 1796111040779,
+   "lastLogin": 1796113889216,
+   "banned": false,
+   "set": {
+    "v": 1,
+    "q": 3,
+    "laser": 1,
+    "tip": 1,
+    "keys": {},
+    "layout": {
+     "v": 2,
+     "d": {},
+     "t": {}
+    },
+    "sens": 3,
+    "decal": {
+     "v": 128,
+     "c": 0
+    },
+    "skin": "track",
+    "gskins": {
+     "rifle": "default",
+     "ak47": "default",
+     "shotgun": "gold",
+     "spas12": "default",
+     "pistol": "gold",
+     "sniper": "default",
+     "grenade": "default",
+     "flash": "default",
+     "smoke": "default",
+     "molotov": "default"
+    },
+    "lobbyGun": {
+     "on": 0,
+     "w": 0,
+     "wid": ""
+    },
+    "menuChar": 0
+   },
+   "unlocked": [
+    "default"
+   ],
+   "gunskins": [],
+   "setAt": 1796113890693
+  },
+  "seat:12": {
+   "seat": 12,
+   "name": "高鑫龙",
+   "salt": "",
+   "hash": "",
+   "created": 1796111249365,
+   "lastLogin": 1796111333743,
+   "banned": false,
+   "set": {
+    "v": 1,
+    "q": 2,
+    "laser": 1,
+    "tip": 1,
+    "keys": {},
+    "layout": {
+     "v": 2,
+     "d": {},
+     "t": {}
+    },
+    "sens": 3,
+    "decal": {
+     "v": 128,
+     "c": 0
+    },
+    "skin": "default",
+    "gskins": {
+     "rifle": "photo",
+     "ak47": "default",
+     "shotgun": "gold",
+     "spas12": "default",
+     "pistol": "diamond",
+     "sniper": "default",
+     "grenade": "default",
+     "flash": "default",
+     "smoke": "default",
+     "molotov": "default"
+    },
+    "lobbyGun": {
+     "on": 0,
+     "w": 0,
+     "wid": ""
+    },
+    "menuChar": 0
+   },
+   "unlocked": [
+    "default"
+   ],
+   "gunskins": [],
+   "setAt": 1796111319404
+  },
+  "seat:41": {
+   "seat": 41,
+   "name": "郑宇杰",
+   "salt": "",
+   "hash": "",
+   "created": 1796111417299,
+   "lastLogin": 1796113732219,
+   "banned": false,
+   "set": {
+    "v": 1,
+    "q": 0,
+    "laser": 1,
+    "tip": 1,
+    "keys": {},
+    "layout": {
+     "v": 2,
+     "d": {},
+     "t": {}
+    },
+    "sens": 3,
+    "decal": {
+     "v": 128,
+     "c": 0
+    },
+    "skin": "default",
+    "gskins": {
+     "rifle": "photo",
+     "ak47": "flame",
+     "shotgun": "diamond",
+     "spas12": "default",
+     "pistol": "diamond",
+     "sniper": "default",
+     "grenade": "default",
+     "flash": "default",
+     "smoke": "default",
+     "molotov": "default"
+    },
+    "lobbyGun": {
+     "on": 0,
+     "w": 0,
+     "wid": ""
+    },
+    "menuChar": 0
+   },
+   "unlocked": [
+    "default"
+   ],
+   "gunskins": [],
+   "setAt": 1796113820448
+  },
+  "seat:37": {
+   "seat": 37,
+   "name": "江皓宸",
+   "salt": "",
+   "hash": "",
+   "created": 1796111450494,
+   "lastLogin": 1796113761448,
+   "banned": false,
+   "set": {
+    "v": 1,
+    "q": 2,
+    "laser": 1,
+    "tip": 1,
+    "keys": {},
+    "layout": {
+     "v": 2,
+     "d": {},
+     "t": {}
+    },
+    "sens": 3,
+    "decal": {
+     "v": 128,
+     "c": 0
+    },
+    "skin": "default",
+    "gskins": {
+     "rifle": "photo",
+     "ak47": "default",
+     "shotgun": "diamond",
+     "spas12": "default",
+     "pistol": "diamond",
+     "sniper": "purple",
+     "grenade": "black",
+     "flash": "default",
+     "smoke": "default",
+     "molotov": "default"
+    },
+    "lobbyGun": {
+     "on": 1,
+     "w": 0,
+     "wid": ""
+    },
+    "menuChar": 1
+   },
+   "unlocked": [
+    "default"
+   ],
+   "gunskins": [],
+   "setAt": 1796113738464
+  },
+  "seat:54": {
+   "seat": 54,
+   "name": "林灏维",
+   "salt": "",
+   "hash": "",
+   "created": 1796112055184,
+   "lastLogin": 1796561934962,
+   "banned": false,
+   "set": {
+    "v": 1,
+    "q": 1,
+    "laser": 0,
+    "tip": 1,
+    "keys": {},
+    "layout": {
+     "v": 2,
+     "d": {},
+     "t": {
+      "stickBase": {
+       "dx": -12.511680603027344,
+       "dy": -0.690338134765625,
+       "s": 1
+      },
+      "vitals": {
+       "dx": 384.5235481262207,
+       "dy": 197.84661865234375,
+       "s": 2.474
+      },
+      "carHud": {
+       "dx": -20.443559646606445,
+       "dy": -39.455291748046875,
+       "s": 1
+      },
+      "btnDrop": {
+       "dx": 527.1953735351562,
+       "dy": 101.69712829589844,
+       "s": 1
+      },
+      "btnPickup": {
+       "dx": 524.52490234375,
+       "dy": 127.49371337890625,
+       "s": 1
+      },
+      "ammo": {
+       "dx": -441.52459716796875,
+       "dy": 430.28202056884766,
+       "s": 0.712
+      },
+      "mapWrap": {
+       "dx": 698.383918762207,
+       "dy": -5.005210876464844,
+       "s": 1
+      },
+      "btnFire": {
+       "dx": -843.6224365234375,
+       "dy": -395.71363830566406,
+       "s": 2.474
+      },
+      "netstat": {
+       "dx": 836.7354507446289,
+       "dy": -161.9591999053955,
+       "s": 1
+      },
+      "btnAds": {
+       "dx": 90.14288330078125,
+       "dy": -61.520355224609375,
+       "s": 1.404
+      },
+      "btnReload": {
+       "dx": 13.52960205078125,
+       "dy": 60.491912841796875,
+       "s": 1.12
+      },
+      "btnJump": {
+       "dx": -27.83148193359375,
+       "dy": 83.50291442871094,
+       "s": 1.572
+      },
+      "btnProne": {
+       "dx": 108.4049072265625,
+       "dy": 115.38394165039062,
+       "s": 1.572
+      },
+      "btnCrouch": {
+       "dx": 12.13360595703125,
+       "dy": 172.35923767089844,
+       "s": 1.572
+      },
+      "btnView": {
+       "dx": 118.63681030273438,
+       "dy": 489.4832077026367,
+       "s": 1
+      },
+      "btnCtrl": {
+       "dx": 64.55668640136719,
+       "dy": 55.338134765625,
+       "s": 1
+      },
+      "btnGfx": {
+       "dx": -8.376358032226562,
+       "dy": -0.2042999267578125,
+       "s": 1
+      },
+      "slots": {
+       "dx": -351.75841903686523,
+       "dy": -126.70196342468262,
+       "s": 1.12
+      }
+     }
+    },
+    "sens": 3,
+    "decal": {
+     "v": 128,
+     "c": 0
+    },
+    "skin": "default",
+    "gskins": {
+     "rifle": "carbine",
+     "ak47": "flame",
+     "shotgun": "default",
+     "spas12": "default",
+     "pistol": "default",
+     "sniper": "black",
+     "grenade": "purple",
+     "flash": "default",
+     "smoke": "default",
+     "molotov": "default"
+    },
+    "lobbyGun": {
+     "on": 1,
+     "w": 1,
+     "wid": "spas12"
+    },
+    "menuChar": 0
+   },
+   "unlocked": [
+    "default"
+   ],
+   "gunskins": [],
+   "setAt": 1796561954263
+  },
+  "seat:02": {
+   "seat": 2,
+   "name": "郑睿",
+   "salt": "",
+   "hash": "",
+   "created": 1796112076318,
+   "lastLogin": 1796113739870,
+   "banned": false,
+   "set": {
+    "v": 1,
+    "q": 2,
+    "laser": 1,
+    "tip": 1,
+    "keys": {},
+    "layout": {
+     "v": 2,
+     "d": {},
+     "t": {}
+    },
+    "sens": 3,
+    "decal": {
+     "v": 128,
+     "c": 0
+    },
+    "skin": "niulai",
+    "gskins": {
+     "rifle": "carbine",
+     "ak47": "flame",
+     "shotgun": "diamond",
+     "spas12": "default",
+     "pistol": "diamond",
+     "sniper": "purple",
+     "grenade": "black",
+     "flash": "default",
+     "smoke": "default",
+     "molotov": "default"
+    },
+    "lobbyGun": {
+     "on": 0,
+     "w": 0,
+     "wid": ""
+    },
+    "menuChar": 0
+   },
+   "unlocked": [
+    "default"
+   ],
+   "gunskins": [],
+   "setAt": 1796112658683
+  },
+  "seat:44": {
+   "seat": 44,
+   "name": "陈旭尧",
+   "salt": "",
+   "hash": "",
+   "created": 1796112196244,
+   "lastLogin": 1796113819081,
+   "banned": false,
+   "set": {
+    "v": 1,
+    "q": 3,
+    "laser": 1,
+    "tip": 1,
+    "keys": {},
+    "layout": {
+     "v": 2,
+     "d": {},
+     "t": {}
+    },
+    "sens": 3,
+    "decal": {
+     "v": 128,
+     "c": 0
+    },
+    "skin": "default",
+    "gskins": {
+     "rifle": "default",
+     "ak47": "default",
+     "shotgun": "default",
+     "spas12": "default",
+     "pistol": "default",
+     "sniper": "default",
+     "grenade": "default",
+     "flash": "default",
+     "smoke": "default",
+     "molotov": "default"
+    },
+    "lobbyGun": {
+     "on": 0,
+     "w": 0,
+     "wid": ""
+    },
+    "menuChar": 0
+   },
+   "unlocked": [
+    "default"
+   ],
+   "gunskins": [],
+   "setAt": 1796112593593
+  },
+  "seat:26": {
+   "seat": 26,
+   "name": "吴博瑞",
+   "salt": "",
+   "hash": "",
+   "created": 1796113814543,
+   "lastLogin": 1796113814543,
+   "banned": false,
+   "set": null,
+   "unlocked": [
+    "default"
+   ],
+   "gunskins": []
+  },
+  "seat:14": {
+   "seat": 14,
+   "name": "高沛熙",
+   "salt": "",
+   "hash": "",
+   "created": 1796113863046,
+   "lastLogin": 1796113863046,
+   "banned": false,
+   "set": null,
+   "unlocked": [
+    "default"
+   ],
+   "gunskins": []
+  }
+ },
+ "tokens": {
+  "ba3ddd5ffb229e18c2533bed1819f9277424195a7fa28988": {
+   "u": "seat:57",
+   "t": 1795843226012
+  },
+  "58a42b8de41000d47845165b31f46a518682898eb664db50": {
+   "u": "seat:06",
+   "t": 1795582472959
+  },
+  "86f5bada312f5bc49fa28aed99ac044d0a56e335c5f7916e": {
+   "u": "seat:57",
+   "t": 1795835697720
+  },
+  "405057a5ce4e999f083d9879fb5057360bfcfd4356f5bfdb": {
+   "u": "seat:57",
+   "t": 1795843497433
+  },
+  "f9132a74a75a76b02fe7ce1897fc052d7b92978370e97e91": {
+   "u": "seat:01",
+   "t": 1795694972365
+  },
+  "bf6c8dc4d3d22866ab767a770712ab7eb54a277235f825e9": {
+   "u": "seat:01",
+   "t": 1795695037319
+  },
+  "bc9af868785bba9208c8b14a0a67f76099e82a3fd611deb2": {
+   "u": "seat:01",
+   "t": 1795695082150
+  },
+  "e4aabb9c76801e5a90048775e808aaa8162642da5ec1825f": {
+   "u": "seat:13",
+   "t": 1796036474035
+  },
+  "d540009d3e9b847c39539f5b3607bd184fab5bb02a349f16": {
+   "u": "seat:57",
+   "t": 1795863405381
+  },
+  "4ae22ae636738154f081d6fd2c5fb44b14d5b7e63e99a724": {
+   "u": "seat:29",
+   "t": 1795844370298
+  },
+  "aa2d9ce8a2e66c7d6d81201697288d85bf53a40b6eb494e7": {
+   "u": "seat:56",
+   "t": 1795848025044
+  },
+  "0756b0151c821bc04a50b10ffb6fea8d3344e72de31978c2": {
+   "u": "seat:18",
+   "t": 1796213594039
+  },
+  "7df7d444ae182d4673b134c8f924c046dfeb9452c802f3c7": {
+   "u": "seat:57",
+   "t": 1796386857980
+  },
+  "290d18d27313003568292d9e19dd14c2a2de61d41a288a05": {
+   "u": "seat:57",
+   "t": 1796016689390
+  },
+  "5b115fae4c5c5bc2fa98cd5b1c0c07b26e9d37b1f84f973e": {
+   "u": "seat:56",
+   "t": 1796113831568
+  },
+  "2f74093337e90b7b646cf5f17a2d6c5192e6e12b047928e3": {
+   "u": "seat:13",
+   "t": 1796111383669
+  },
+  "7d75cdc085dce627b4a36c948b284b68353c42526edb9dfe": {
+   "u": "seat:12",
+   "t": 1796111333743
+  },
+  "0de24a1444949aed47934e000d8bdab7fa62020b89a12ece": {
+   "u": "seat:06",
+   "t": 1796111353401
+  },
+  "3ac4dcf34d4f4621d3453bf8db615a45230eab220c7394b6": {
+   "u": "seat:11",
+   "t": 1796112045854
+  },
+  "761e9e52a07dfee0c8c4a12f639063387c6da0131763dabc": {
+   "u": "seat:18",
+   "t": 1796112426032
+  },
+  "2a989f20bce86031d2a53138e1d2203b0b3055d559f39937": {
+   "u": "seat:29",
+   "t": 1796113777955
+  },
+  "b4e4c4d6ce8d9f4cc2c04d0059e9dc7f007ecbc58a3dcc92": {
+   "u": "seat:41",
+   "t": 1796113820448
+  },
+  "1156049351663b40b6cb8dd2022bcfb1ecb64722019e80c8": {
+   "u": "seat:37",
+   "t": 1796113761448
+  },
+  "8c5189697826da53d4d6596ff1fcc3ccaee6ff2716ded62a": {
+   "u": "seat:54",
+   "t": 1796112395980
+  },
+  "3bc3265f5796b2e67d79dd8393143c7026b9a7bd23090a05": {
+   "u": "seat:13",
+   "t": 1796112115369
+  },
+  "39e702abfaf4b5b85d8e18ad1e7a4471a59aecf60715d3c0": {
+   "u": "seat:02",
+   "t": 1796113739870
+  },
+  "3bc01b8df8f00a6821d12ef2b5cd9525c6d4466e3e8e4898": {
+   "u": "seat:06",
+   "t": 1796113882860
+  },
+  "4f806f759fadf83c35a741375b98ddc7d44b0ad627f46a2a": {
+   "u": "seat:44",
+   "t": 1796113819081
+  },
+  "11fac19c21c33d8580f7b0cef0e2b1c25c0dde5f4c243b7f": {
+   "u": "seat:54",
+   "t": 1796113888524
+  },
+  "50c50b6a49e430bf8a832d700ff4f0231dfbaf7a4babaf04": {
+   "u": "seat:57",
+   "t": 1796113844340
+  },
+  "1a726b9604fa50eb3730e94693e0e05b23ab09ed1e8c1854": {
+   "u": "seat:13",
+   "t": 1796113869549
+  },
+  "22adfe244446d8bf14b47557722aef9c508fd710905cfc23": {
+   "u": "seat:26",
+   "t": 1796113815312
+  },
+  "497d5d5de28edcde988c078a537e2cf26dc9a1ba53493070": {
+   "u": "seat:14",
+   "t": 1796113863661
+  },
+  "2be60bcddae101420120b91e2674c7e9f5c87ceeebbeeb99": {
+   "u": "seat:49",
+   "t": 1796113890693
+  },
+  "fc4269ffabb30c2629aa9e4d2576c2af76e8989409fcc92b": {
+   "u": "seat:54",
+   "t": 1796561954263
+  },
+  "e3626a61020aa3d07c765795aba40ffbd90bea4751fe40bc": {
+   "u": "seat:54",
+   "t": 1796124234965
+  },
+  "7db633b7d3ed3bf91b1dbaea0ff8a50e4855b3327260a2b5": {
+   "u": "seat:56",
+   "t": 1796545930837
+  },
+  "4548a1036da75301b5fae5361f61184d2cd0586988228393": {
+   "u": "seat:13",
+   "t": 1796454382813
+  },
+  "7505c152697167da73eee51e6cdb2c751bbfa5442f179a7e": {
+   "u": "seat:29",
+   "t": 1796305859048
+  },
+  "37f79a1af9749a60804d121933f4bd2d73f55c1c371ad929": {
+   "u": "seat:57",
+   "t": 1796386338747
+  },
+  "51c44a4889cccd14d07b4f3c0043afee38a746bc9917a928": {
+   "u": "seat:13",
+   "t": 1796384800585
+  },
+  "ebca0da8a65943aab55e7eb8d5091f950030f4e9c37a9fed": {
+   "u": "seat:06",
+   "t": 1796444056834
+  },
+  "b19e22c3a12f72cea6d4b392c67108124b5fcc63f399f90c": {
+   "u": "seat:57",
+   "t": 1796713454567
+  }
+ }
+}

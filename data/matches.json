@@ -1,0 +1,474 @@
+{
+ "v": 1,
+ "items": [
+  {
+   "t": 1796113329745,
+   "room": "TDMPLK23",
+   "rtype": "normal",
+   "map": "planks",
+   "mode": "tdm",
+   "dur": 904,
+   "winner": "B",
+   "scoreA": 2,
+   "scoreB": 7,
+   "round": 1,
+   "roundTotal": 5,
+   "players": [
+    {
+     "seat": 18,
+     "name": "王俊哲",
+     "team": "B",
+     "kills": 7,
+     "deaths": 2,
+     "headshots": 6,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    }
+   ]
+  },
+  {
+   "t": 1796113245725,
+   "room": "TDMPLK22",
+   "rtype": "normal",
+   "map": "planks",
+   "mode": "tdm",
+   "dur": 903,
+   "winner": "A",
+   "scoreA": 15,
+   "scoreB": 9,
+   "round": 1,
+   "roundTotal": 5,
+   "players": [
+    {
+     "seat": 56,
+     "name": "王鑫烁",
+     "team": "B",
+     "kills": 9,
+     "deaths": 15,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 2,
+     "name": "郑睿",
+     "team": "A",
+     "kills": 1,
+     "deaths": 0,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    }
+   ]
+  },
+  {
+   "t": 1796113119711,
+   "room": "TDMPLK41",
+   "rtype": "normal",
+   "map": "planks",
+   "mode": "tdm",
+   "dur": 902,
+   "winner": "A",
+   "scoreA": 28,
+   "scoreB": 13,
+   "round": 1,
+   "roundTotal": 5,
+   "players": [
+    {
+     "seat": 13,
+     "name": "赵子硕",
+     "team": "A",
+     "kills": 18,
+     "deaths": 6,
+     "headshots": 10,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 6,
+     "name": "陈志康",
+     "team": "B",
+     "kills": 1,
+     "deaths": 12,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 44,
+     "name": "陈旭尧",
+     "team": "B",
+     "kills": 12,
+     "deaths": 16,
+     "headshots": 1,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 49,
+     "name": "林家豪",
+     "team": "A",
+     "kills": 6,
+     "deaths": 6,
+     "headshots": 1,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    }
+   ]
+  },
+  {
+   "t": 1796104222501,
+   "room": "TDMPL1",
+   "rtype": "normal",
+   "map": "plaza",
+   "mode": "tdm",
+   "dur": 917,
+   "winner": "A",
+   "scoreA": 5,
+   "scoreB": 0,
+   "round": 1,
+   "roundTotal": 5,
+   "players": [
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "B",
+     "kills": 0,
+     "deaths": 1,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 1
+    },
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "A",
+     "kills": 4,
+     "deaths": 0,
+     "headshots": 3,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "B",
+     "kills": 0,
+     "deaths": 1,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "A",
+     "kills": 0,
+     "deaths": 0,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "B",
+     "kills": 0,
+     "deaths": 1,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "A",
+     "kills": 1,
+     "deaths": 0,
+     "headshots": 1,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "B",
+     "kills": 0,
+     "deaths": 1,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "A",
+     "kills": 0,
+     "deaths": 0,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "B",
+     "kills": 0,
+     "deaths": 1,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "A",
+     "kills": 0,
+     "deaths": 0,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    }
+   ]
+  },
+  {
+   "t": 1796038236998,
+   "room": "BR1",
+   "rtype": "neighbor",
+   "map": "neighbor",
+   "mode": "bomb",
+   "dur": 147,
+   "winner": "B",
+   "scoreA": 0,
+   "scoreB": 0,
+   "round": 1,
+   "roundTotal": 5,
+   "players": [
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "A",
+     "kills": 0,
+     "deaths": 1,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "B",
+     "kills": 0,
+     "deaths": 0,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    }
+   ]
+  },
+  {
+   "t": 1796017995340,
+   "room": "TDMPLK21",
+   "rtype": "normal",
+   "map": "planks",
+   "mode": "tdm",
+   "dur": 12,
+   "winner": "B",
+   "scoreA": 0,
+   "scoreB": 0,
+   "round": 1,
+   "roundTotal": 5,
+   "players": [
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "A",
+     "kills": 0,
+     "deaths": 0,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "B",
+     "kills": 0,
+     "deaths": 0,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    }
+   ]
+  },
+  {
+   "t": 1796016871768,
+   "room": "TDMPLK21",
+   "rtype": "normal",
+   "map": "planks",
+   "mode": "tdm",
+   "dur": 12,
+   "winner": "B",
+   "scoreA": 0,
+   "scoreB": 1,
+   "round": 1,
+   "roundTotal": 5,
+   "players": [
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "A",
+     "kills": 0,
+     "deaths": 1,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "B",
+     "kills": 1,
+     "deaths": 0,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    }
+   ]
+  },
+  {
+   "t": 1796016708489,
+   "room": "TDMPLK21",
+   "rtype": "normal",
+   "map": "planks",
+   "mode": "tdm",
+   "dur": 15,
+   "winner": "B",
+   "scoreA": 0,
+   "scoreB": 1,
+   "round": 1,
+   "roundTotal": 5,
+   "players": [
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "A",
+     "kills": 0,
+     "deaths": 1,
+     "headshots": 0,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "B",
+     "kills": 1,
+     "deaths": 0,
+     "headshots": 1,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    }
+   ]
+  },
+  {
+   "t": 1795582301907,
+   "room": "TDMPLK21",
+   "rtype": "normal",
+   "map": "planks",
+   "mode": "tdm",
+   "dur": 492,
+   "winner": "B",
+   "scoreA": 11,
+   "scoreB": 30,
+   "round": 1,
+   "roundTotal": 5,
+   "players": [
+    {
+     "seat": 6,
+     "name": "陈志康",
+     "team": "A",
+     "kills": 11,
+     "deaths": 30,
+     "headshots": 4,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "B",
+     "kills": 30,
+     "deaths": 11,
+     "headshots": 10,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    }
+   ]
+  },
+  {
+   "t": 1795581806308,
+   "room": "TDMPLK21",
+   "rtype": "normal",
+   "map": "planks",
+   "mode": "tdm",
+   "dur": 461,
+   "winner": "B",
+   "scoreA": 6,
+   "scoreB": 30,
+   "round": 1,
+   "roundTotal": 5,
+   "players": [
+    {
+     "seat": 6,
+     "name": "陈志康",
+     "team": "A",
+     "kills": 6,
+     "deaths": 30,
+     "headshots": 4,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    },
+    {
+     "seat": 57,
+     "name": "林帅",
+     "team": "B",
+     "kills": 30,
+     "deaths": 6,
+     "headshots": 10,
+     "shots": 0,
+     "hits": 0,
+     "offline": 0
+    }
+   ]
+  }
+ ]
+}

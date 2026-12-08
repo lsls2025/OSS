@@ -1,0 +1,13 @@
+{
+ "v": 1,
+ "policy": {
+  "training:plaza": "hidden",
+  "training:square": "hidden",
+  "bomb:plaza": "hidden",
+  "bomb:square": "hidden"
+ },
+ "lock": {
+  "tdm": true
+ },
+ "at": 1796704175394
+}

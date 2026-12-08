@@ -1,0 +1,13 @@
+{
+  "name": "operation-ironhold",
+  "version": "1.0.0",
+  "private": true,
+  "description": "单文件 3D 射击游戏与房间制联机服务端",
+  "scripts": {
+    "start": "node server.js",
+    "build": "node tools/inline_game.js"
+  },
+  "dependencies": {
+    "ws": "^8.22.0"
+  }
+}

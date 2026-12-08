@@ -1,0 +1,71 @@
+{
+ "v": 1,
+ "seededGun": true,
+ "seenGun": [
+  "rifle:carbine",
+  "rifle:gold",
+  "ak47:gold",
+  "shotgun:gold",
+  "shotgun:puregold",
+  "shotgun:diamond",
+  "spas12:gold",
+  "spas12:puregold",
+  "spas12:diamond",
+  "pistol:gold",
+  "pistol:puregold",
+  "pistol:diamond",
+  "sniper:gold",
+  "sniper:black",
+  "sniper:purple",
+  "grenade:purple",
+  "grenade:gold",
+  "grenade:black"
+ ],
+ "char": {},
+ "gun": {
+  "rifle:carbine": {
+   "mode": "forever",
+   "until": 0
+  },
+  "shotgun:gold": {
+   "mode": "forever",
+   "until": 0
+  },
+  "shotgun:diamond": {
+   "mode": "forever",
+   "until": 0
+  },
+  "spas12:gold": {
+   "mode": "forever",
+   "until": 0
+  },
+  "spas12:diamond": {
+   "mode": "forever",
+   "until": 0
+  },
+  "pistol:gold": {
+   "mode": "forever",
+   "until": 0
+  },
+  "pistol:diamond": {
+   "mode": "forever",
+   "until": 0
+  },
+  "sniper:black": {
+   "mode": "forever",
+   "until": 0
+  },
+  "sniper:purple": {
+   "mode": "forever",
+   "until": 0
+  },
+  "grenade:purple": {
+   "mode": "forever",
+   "until": 0
+  },
+  "grenade:black": {
+   "mode": "forever",
+   "until": 0
+  }
+ }
+}
